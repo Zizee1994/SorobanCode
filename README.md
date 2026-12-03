@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="https://trustrove.vercel.app/og-image.png" alt="TrusTrove Contracts" width="600" />
+  <img src="https://trustrove.vercel.app/og-image.png" alt="SorobanCode Contracts" width="600" />
 </p>
 
 
-<h1 align="center">TrusTrove — Smart Contracts</h1>
+<h1 align="center">SorobanCode — Smart Contracts</h1>
 
 
 <p align="center">
-  Soroban smart contracts powering the TrusTrove trade finance protocol on Stellar. 
+  Soroban smart contracts powering SorobanCode on Stellar.
   The protocol uses a pool_factory + per-asset pool instance model, allowing independent liquidity pools per asset.
 </p> 
 
@@ -37,9 +37,9 @@
 
 ---
 
-## What is TrusTrove?
+## What is SorobanCode?
 
-TrusTrove is a decentralized trade finance protocol on Stellar. SMEs tokenize unpaid invoices and receive immediate USDC funding from a shared liquidity pool. Liquidity providers deposit USDC and earn yield from discount fees when invoices repay. No banks, no brokers — five deployable Soroban contracts power the protocol.
+SorobanCode is a decentralized trade finance protocol on Stellar. SMEs tokenize unpaid invoices and receive immediate USDC funding from a shared liquidity pool. Liquidity providers deposit USDC and earn yield from discount fees when invoices repay. No banks, no brokers — Soroban smart contracts power the protocol.
 
 ---
 
@@ -949,7 +949,7 @@ Or on Windows (PowerShell):
 ./scripts/deploy.ps1
 ```
 
-The deploy script prints all four contract IDs at the end. Paste them into `TrusTrove-app/.env.local`.
+The deploy script prints all four contract IDs at the end. Paste them into the SorobanCode app's `.env.local`.
 
 #### Stellar CLI Setup (Linux, macOS, Windows)
 
@@ -967,7 +967,7 @@ The deploy script requires the Stellar CLI. Choose one:
 
 ## Known Centralization Risks & Roadmap
 
-TrusTrove is in active development on Stellar testnet. Several centralization trade-offs were made deliberately to ship a working protocol quickly. They are documented here so contributors and users understand the current trust model and can help drive the path to a more decentralized design.
+SorobanCode is in active development on Stellar testnet. Several centralization trade-offs were made deliberately to ship a working protocol quickly. They are documented here so contributors and users understand the current trust model and can help drive the path to a more decentralized design.
 
 ### Admin key controls critical operations
 
